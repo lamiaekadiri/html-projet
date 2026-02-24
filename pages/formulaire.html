@@ -1,0 +1,60 @@
+<main>
+  <h2>Formulaire</h2>
+
+  <form action="confirmation.html" method="get">
+
+    <div>
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" required>
+    </div>
+
+    <div>
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div>
+      <label for="age">Âge :</label>
+      <input type="number" id="age" name="age" min="0" required>
+    </div>
+
+    <div>
+      <label for="ville">Ville :</label>
+      <select id="ville" name="ville" required>
+        <option value="">-- Choisir --</option>
+        <option value="rabat">Rabat</option>
+        <option value="casablanca">Casablanca</option>
+        <option value="tanger">Tanger</option>
+      </select>
+    </div>
+
+    <fieldset>
+      <legend>Statut :</legend>
+      <label>
+        <input type="radio" name="statut" value="etudiant" required>
+        Étudiant
+      </label>
+      <label>
+        <input type="radio" name="statut" value="salarie">
+        Salarié
+      </label>
+    </fieldset>
+
+    <div>
+      <label>
+        <input type="checkbox" name="conditions" value="ok" required>
+        J’accepte les conditions
+      </label>
+    </div>
+
+    <div>
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+    </div>
+
+    <div>
+      <button type="submit">Envoyer</button>
+    </div>
+
+  </form>
+</main>
