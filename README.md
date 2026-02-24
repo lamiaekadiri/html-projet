@@ -17,3 +17,4 @@ Ouvrir le dossier dans VS Code puis lancer Live Server sur index.html.
 - Navigation simple avec liens relatifs
 - Style CSS unique, mise en page centrée (max-width), formulaire lisible
 - Palette simple (fond gris + éléments blancs + bouton bleu)
+Projet réalisé par Lamyae.
